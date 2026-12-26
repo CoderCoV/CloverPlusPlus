@@ -1,0 +1,9 @@
+{
+  "name": "CloverPlusPlus",
+  "version_number": "1.0.4",
+  "website_url": "https://github.com/CoderCoV/CloverPlusPlus",
+  "description": "Essential performance optimization and bugfix mod for CloverPit. Fixes high-deadline freezes, camera softlocks, and ticket integer overflows.",
+  "dependencies": [
+    "BepInEx-BepInExPack-5.4.2305"
+  ]
+}
